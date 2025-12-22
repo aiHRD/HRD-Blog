@@ -1,4 +1,4 @@
-version: '3.8'
+# docker-compose.yml
 services:
   web:
     container_name: HRD-Blog
@@ -6,6 +6,6 @@ services:
     ports:
       - "127.0.0.1:8080:80"
     volumes:
-      - /cyjk/hrdblog/dist:/usr/share/nginx/html/dist:ro
-      - /cyjk/hrdblog/other:/usr/share/nginx/html/other:ro
+      - /cyjk/hrdblog/dist:/usr/share/nginx/html:ro          # 主站
+      - /cyjk/hrdblog/other:/usr/share/nginx/other:ro        # 所有子项目放这里
     restart: unless-stopped
