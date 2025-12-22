@@ -8,7 +8,7 @@ draft: false
 pinned: true
 ---
 
-# CI/CD流程 - Astro/fuwai博客配置教程1111111
+# CI/CD流程 - Astro/fuwai博客配置教程111111111111111111
 
 ## 前言
 
