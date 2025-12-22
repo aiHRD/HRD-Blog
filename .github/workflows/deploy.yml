@@ -37,6 +37,8 @@ jobs:
           ls -la docker/ || echo "docker/ not found"
           # 检查根目录是否有 docker-compose.yml
           test -f docker-compose.yml && echo "docker-compose.yml exists" || echo "docker-compose.yml missing"
+          # 检查 other/ 目录是否存在
+          ls -la other/ || echo "other/ not found"
 
       # 步骤 4：将构建产物和部署配置文件上传到远程服务器
       - name: Upload Files to Server
