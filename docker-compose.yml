@@ -6,6 +6,6 @@ services:
     ports:
       - "127.0.0.1:8080:80"
     volumes:
-      - /cyjk/hrdblog/dist:/usr/share/nginx/html:ro
-      - /cyjk/hrdblog/other:/usr/share/nginx/html/other
+      - /cyjk/hrdblog/dist:/usr/share/nginx/html/dist:ro
+      - /cyjk/hrdblog/other:/usr/share/nginx/html/other:ro
     restart: unless-stopped

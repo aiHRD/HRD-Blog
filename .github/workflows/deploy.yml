@@ -71,9 +71,6 @@ jobs:
             # 进入部署目录
             cd /cyjk/hrdblog
 
-            # 创建a项目和b项目的目录
-            mkdir -p dist/a dist/b
-
             # 停止并删除旧的容器（如果存在）
             docker compose down
 
